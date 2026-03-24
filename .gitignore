@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Config (secrets)
+config/secret.json
+
+# Logs
+logs/*.log
+logs/*.err.txt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Firmware files (large binaries)
+*.ufw
+*.fw

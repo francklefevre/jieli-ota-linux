@@ -1,0 +1,12 @@
+{
+  "taskName": "jieli-ota-linux",
+  "applicationName": "jieli-ota-linux",
+  "directory": "../jieli-ota-linux",
+  "command": "python3 ./jl_ota.py",
+  "repoOwner": "francklefevre",
+  "gitToken": "",
+  "refresh": "",
+  "environment": {},
+  "serverPort": null,
+  "schedule": ""
+}
